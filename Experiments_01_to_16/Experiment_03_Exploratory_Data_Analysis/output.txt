@@ -1,0 +1,35 @@
+'data.frame':	15 obs. of  3 variables:
+ $ Age       : num  23 25 27 28 30 32 34 35 38 40 ...
+ $ Experience: num  1 2 3 4 6 8 9 10 13 15 ...
+ $ Salary    : num  28 30 34 36 42 48 50 54 62 68 ...
+      Age         Experience        Salary      
+ Min.   :23.0   Min.   : 1.00   Min.   : 28.00  
+ 1st Qu.:29.0   1st Qu.: 5.00   1st Qu.: 39.00  
+ Median :35.0   Median :10.00   Median : 54.00  
+ Mean   :36.8   Mean   :12.33   Mean   : 68.93  
+ 3rd Qu.:43.5   3rd Qu.:18.50   3rd Qu.: 77.00  
+ Max.   :55.0   Max.   :30.00   Max.   :250.00  
+
+Mean   : 68.93333 
+Median : 54 
+Mode   : 28 (all values occur once, so first value is shown)
+
+Range    : 28 250 
+Variance : 2931.92 
+Std. Dev : 54.15 
+  0%  25%  50%  75% 100% 
+  28   39   54   77  250 
+IQR      : 38 
+
+Lower fence: -18 | Upper fence: 134 
+Outliers   : 250 
+boxplot.stats outliers: 250 
+
+Cor(Experience, Salary): 0.823 
+             Age Experience Salary
+Age        1.000      0.998  0.804
+Experience 0.998      1.000  0.823
+Salary     0.804      0.823  1.000
+
+Mean > Median: TRUE -> right (positive) skew
+All salaries are unique, so there is no informative unique mode. Mean above median suggests right skew in this sample.

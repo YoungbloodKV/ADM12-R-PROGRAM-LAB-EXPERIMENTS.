@@ -1,0 +1,10 @@
+Sourcing: source_example.R 
+
+> students <- data.frame(name = c("Arun", "Priya", "Rahul"), 
++     Marks = c(85, 90, 75))
+
+> print(students)
+   name Marks
+1  Arun    85
+2 Priya    90
+3 Rahul    75

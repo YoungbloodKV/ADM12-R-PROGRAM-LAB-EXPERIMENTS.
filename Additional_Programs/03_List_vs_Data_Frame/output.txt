@@ -1,0 +1,9 @@
+$Name
+[1] "Ram"
+
+$Marks
+[1] 85 90 95
+
+  Name Marks
+1  Ram    90
+2 Arun    85

@@ -1,0 +1,41 @@
+REFERENCE OUTPUT FROM THE PROVIDED LAB MANUAL
+Not a live R execution log. Run the script to create Output.txt.
+Cluster numbers can vary; compare the membership and centres rather than labels.
+
+Total within-cluster SS for k = 1 to 6:
+[1] 38.000  8.778  0.503  0.356  0.283  0.211
+Average silhouette width:
+ k = 2 : 0.7
+ k = 3 : 0.865
+ k = 4 : 0.734
+ k = 5 : 0.538
+Cluster sizes:
+[1] 6 7 7
+Cluster centres (original units):
+  Cluster   Income Spending
+1       1 89.50000 16.16667
+2       2 48.85714 49.57143
+3       3 18.00000 79.28571
+Between_SS / Total_SS: 98.68 %
+Cluster membership:
+   Customer Cluster
+15       15       1
+16       16       1
+17       17       1
+18       18       1
+19       19       1
+20       20       1
+8         8       2
+9         9       2
+10       10       2
+11       11       2
+12       12       2
+13       13       2
+14       14       2
+1         1       3
+2         2       3
+3         3       3
+4         4       3
+5         5       3
+6         6       3
+7         7       3

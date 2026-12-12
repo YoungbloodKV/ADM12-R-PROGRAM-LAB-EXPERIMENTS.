@@ -1,0 +1,52 @@
+'data.frame':	50 obs. of  2 variables:
+ $ speed: num  4 4 7 7 8 9 10 10 10 11 ...
+ $ dist : num  2 10 4 22 16 10 18 26 34 17 ...
+     speed           dist       
+ Min.   : 4.0   Min.   :  2.00  
+ 1st Qu.:12.0   1st Qu.: 26.00  
+ Median :15.0   Median : 36.00  
+ Mean   :15.4   Mean   : 42.98  
+ 3rd Qu.:19.0   3rd Qu.: 56.00  
+ Max.   :25.0   Max.   :120.00  
+
+Call:
+lm(formula = dist ~ speed, data = train)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-18.820  -8.798  -2.272   5.614  44.951 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept) -22.0481     7.4169  -2.973  0.00548 ** 
+speed         4.0457     0.4589   8.817 3.44e-10 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 13.08 on 33 degrees of freedom
+Multiple R-squared:  0.702,	Adjusted R-squared:  0.693 
+F-statistic: 77.73 on 1 and 33 DF,  p-value: 3.435e-10
+
+   speed dist predicted
+1      4    2  -5.86526
+2      4   10  -5.86526
+6      9   10  14.36329
+16    13   26  30.54613
+18    13   34  30.54613
+20    14   26  34.59184
+22    14   60  34.59184
+23    14   80  34.59184
+34    18   76  50.77468
+35    18   84  50.77468
+38    19   68  54.82039
+39    20   32  58.86610
+44    22   66  66.95752
+46    24   70  75.04895
+47    24   92  75.04895
+Test RMSE (feet): 20.15932 
+Test MAE (feet): 15.79706 
+       fit       lwr      upr
+1 18.40900 -9.052449 45.87045
+2 38.63755 11.644836 65.63027
+3 58.86610 31.541012 86.19120
+Result: regression fitted and evaluated on held-out observations. Check linearity, independence and constant error variance; normal errors are assumed for inference. Historical data are illustrative only.

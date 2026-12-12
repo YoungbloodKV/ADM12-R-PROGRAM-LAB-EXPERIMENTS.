@@ -1,0 +1,22 @@
+'data.frame':	40 obs. of  4 variables:
+ $ Marks     : num  54 59 85 63 64 88 69 43 52 55 ...
+ $ Attendance: num  58 67 85 90 84 89 76 49 68 64 ...
+ $ Department: chr  "ECE" "IT" "IT" "IT" ...
+ $ Grade     : Ord.factor w/ 4 levels "D"<"C"<"B"<"A": 2 2 4 3 3 4 3 2 2 2 ...
+
+Marks      : Quantitative - discrete
+Attendance : Quantitative - continuous (measured as a percentage)
+Department : Qualitative  - nominal
+Grade      : Qualitative  - ordinal
+
+Frequency distribution of Marks:
+     Class Frequency Relative Cumulative
+1  [20,30)         0    0.000          0
+2  [30,40)         2    0.050          2
+3  [40,50)         4    0.100          6
+4  [50,60)        12    0.300         18
+5  [60,70)        10    0.250         28
+6  [70,80)         7    0.175         35
+7  [80,90)         5    0.125         40
+8 [90,100]         0    0.000         40
+Histogram/polygon: numeric distribution; ogive: cumulative frequency; bar/pie: categories; boxplot: group spread; scatter: numeric relationship.
