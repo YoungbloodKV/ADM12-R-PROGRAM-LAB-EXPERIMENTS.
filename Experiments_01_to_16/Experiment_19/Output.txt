@@ -1,0 +1,7 @@
+Temperature readings: 153 
+Complete ozone-temperature pairs: 116 
+Median temperature by month (F)
+May Jun Jul Aug Sep 
+ 66  78  84  82  76 
+PNG saved: TRUE 
+File: exp19_airquality_panels.png 

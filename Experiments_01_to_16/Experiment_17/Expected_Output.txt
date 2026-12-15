@@ -1,0 +1,3 @@
+Cars plotted: 32
+PNG saved: TRUE
+File: exp17_weight_mileage.png

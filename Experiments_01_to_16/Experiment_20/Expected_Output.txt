@@ -1,0 +1,23 @@
+Missing values by variable
+   Temp   Ozone Solar.R
+      0      37       7
+Rows used: 111 of 153
+
+Descriptive statistics
+      Temp           Ozone                   Solar.R
+ Min.   :57.00   Min.   : 1.0             Min.   : 7.0
+ 1st Qu.:71.00   1st Qu.: 18.0            1st Qu.:113.5
+ Median :79.00   Median : 31.0            Median :207.0
+ Mean   :77.79   Mean   : 42.1            Mean   :184.8
+ 3rd Qu.:84.50   3rd Qu.: 62.0            3rd Qu.:255.5
+ Max.   :97.00   Max.   :168.0            Max.   :334.0
+
+Means (rounded to 2 decimals)
+   Temp   Ozone Solar.R
+  77.79   42.10 184.80
+
+Pearson correlations
+         Temp Ozone Solar.R
+Temp    1.000 0.699   0.294
+Ozone   0.699 1.000   0.348
+Solar.R 0.294 0.348   1.000

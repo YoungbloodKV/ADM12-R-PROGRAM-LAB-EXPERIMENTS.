@@ -1,0 +1,813 @@
+Missing values by variable
+   Temp   Ozone Solar.R 
+      0      37       7 
+Rows used: 111 of 153 
+
+Descriptive statistics
+      Temp           Ozone          Solar.R     
+ Min.   :57.00   Min.   :  1.0   Min.   :  7.0  
+ 1st Qu.:71.00   1st Qu.: 18.0   1st Qu.:113.5  
+ Median :79.00   Median : 31.0   Median :207.0  
+ Mean   :77.79   Mean   : 42.1   Mean   :184.8  
+ 3rd Qu.:84.50   3rd Qu.: 62.0   3rd Qu.:255.5  
+ Max.   :97.00   Max.   :168.0   Max.   :334.0  
+
+Means (rounded to 2 decimals)
+   Temp   Ozone Solar.R 
+  77.79   42.10  184.80 
+
+Pearson correlations
+         Temp Ozone Solar.R
+Temp    1.000 0.699   0.294
+Ozone   0.699 1.000   0.348
+Solar.R 0.294 0.348   1.000
+Pearson correlations (all 150 flowers)
+             Sepal length Sepal width Petal length Petal width
+Sepal length        1.000      -0.118        0.872       0.818
+Sepal width        -0.118       1.000       -0.428      -0.366
+Petal length        0.872      -0.428        1.000       0.963
+Petal width         0.818      -0.366        0.963       1.000
+PNG saved: TRUE  
+
+Saved output: C:\Users\KEERTHIVASAN S\Documents\Experiment_18_Output.txt 
+Saved graph: C:\Users\KEERTHIVASAN S\Documents\exp18_iris_matrix.png 
+Pearson correlations (all 150 flowers)
+             Sepal length Sepal width Petal length Petal width
+Sepal length        1.000      -0.118        0.872       0.818
+Sepal width        -0.118       1.000       -0.428      -0.366
+Petal length        0.872      -0.428        1.000       0.963
+Petal width         0.818      -0.366        0.963       1.000
+PNG saved: TRUE  
+
+Saved output: C:\Users\KEERTHIVASAN S\Downloads\Experiment_18_Output.txt 
+Saved graph: C:\Users\KEERTHIVASAN S\Downloads\exp18_iris_matrix.png 
+             Sepal.Length Sepal.Width Petal.Length Petal.Width
+Sepal.Length        1.000      -0.118        0.872       0.818
+Sepal.Width        -0.118       1.000       -0.428      -0.366
+Petal.Length        0.872      -0.428        1.000       0.963
+Petal.Width         0.818      -0.366        0.963       1.000
+Temperature readings: 153 
+Complete ozone-temperature pairs: 116 
+Median temperature by month (F)
+May Jun Jul Aug Sep 
+ 66  78  84  82  76 
+PNG saved: TRUE 
+File: C:/Users/KEERTHIVASAN S/Documents/exp19_airquality_panels.png  
+
+Saved output: C:\Users\KEERTHIVASAN S\Documents\Experiment_19_Output.txt 
+Saved graph: C:\Users\KEERTHIVASAN S\Documents\exp19_airquality_panels.png 
+EXPERIMENT 10 - Arrays and Matrix Algebra
+[1] 2 2 6
+$Admit
+[1] "Admitted" "Rejected"
+
+$Gender
+[1] "Male"   "Female"
+
+$Dept
+[1] "A" "B" "C" "D" "E" "F"
+
+          Gender
+Admit      Male Female
+  Admitted  512     89
+  Rejected  313     19
+          Gender
+Admit      Male Female
+  Admitted 1198    557
+  Rejected 1493   1278
+  Male Female 
+ 0.445  0.304 
+        Dept
+Gender       A    B     C     D     E     F
+  Male   0.621 0.63 0.369 0.331 0.277 0.059
+  Female 0.824 0.68 0.341 0.349 0.239 0.070
+[1] "A" "B" "D" "F"
+        Dept
+Gender     A   B   C   D   E   F
+  Male   825 560 325 417 191 373
+  Female 108  25 593 375 393 341
+[1] 6 2 2
+             normal_equations            lm
+Intercept       -3.482259e+03 -3.482259e+03
+GNP.deflator     1.506187e-02  1.506187e-02
+GNP             -3.581918e-02 -3.581918e-02
+Unemployed      -2.020230e-02 -2.020230e-02
+Armed.Forces    -1.033227e-02 -1.033227e-02
+Population      -5.110411e-02 -5.110411e-02
+Year             1.829151e+00  1.829151e+00
+[1] 2.574163e-05
+    Intercept  GNP.deflator           GNP    Unemployed  Armed.Forces    Population 
+-3.482259e+03  1.506187e-02 -3.581918e-02 -2.020230e-02 -1.033227e-02 -5.110411e-02 
+         Year 
+ 1.829151e+00 
+[1] 7
+[1] 0
+[1] 23845862
+[1] 5.685684e+14
+        var1         var2      r
+1        GNP GNP.deflator 0.9916
+2 Population GNP.deflator 0.9792
+3       Year GNP.deflator 0.9911
+4 Population          GNP 0.9911
+5       Year          GNP 0.9953
+6       Year   Population 0.9940
+                  original       rounded pct_change
+Intercept    -3.482259e+03 -3.794763e+03  -8.974193
+GNP.deflator  1.506187e-02  6.249668e-02 314.933018
+GNP          -3.581918e-02 -5.644794e-02 -57.591372
+Unemployed   -2.020230e-02 -2.294352e-02 -13.568886
+Armed.Forces -1.033227e-02 -1.067746e-02  -3.340901
+Population   -5.110411e-02  9.385308e-02 283.650759
+Year          1.829151e+00  1.982452e+00   8.380942
+[1] 3.5988956 1.6319192 1.1119412 0.7075042 0.3846417 0.3074617 0.1444488 0.1131877
+                [,1]      [,2]      [,3]       [,4]       [,5]       [,6]      [,7]       [,8]
+proportion 0.4498619 0.2039899 0.1389926 0.08843803 0.04808021 0.03843271 0.0180561 0.01414846
+cumulative 0.4498619 0.6538519 0.7928445 0.88128252 0.92936273 0.96779544 0.9858515 1.00000000
+                   PC1         PC2
+Population -0.12642809 -0.41087417
+Income      0.29882991 -0.51897884
+Illiteracy -0.46766917 -0.05296872
+Life Exp    0.41161037  0.08165611
+Murder     -0.44425672 -0.30694934
+HS Grad     0.42468442 -0.29876662
+Frost       0.35741244  0.15358409
+Area        0.03338461 -0.58762446
+[1] TRUE
+[1] TRUE
+   Minnesota North Dakota         Iowa         Utah     Nebraska 
+    2.433616     2.417668     2.321812     2.262837     2.181017 
+[1] 13.279529  8.942262  7.381403  5.887929  4.341364  3.881446  2.660449  2.355037
+Rank-2 approximation keeps 65.4 % variation
+[1] 0.6538519
+[1] 0.5883436
+   state   variable   original      rank2
+1 Alaska     Income  3.0582456  3.1463478
+2 Alaska Illiteracy  0.5413980 -0.2035124
+3 Alaska     Murder  1.0624293  1.2069068
+4  Texas     Income -0.4032744  0.4866241
+5  Texas Illiteracy  1.6898180  1.2520679
+6  Texas     Murder  1.3062300  1.7866836
+7   Iowa     Income  0.3127899  0.4152099
+8   Iowa Illiteracy -1.0992020 -1.1142765
+9   Iowa     Murder -1.3755778 -1.1962682
+package ‘repurrrsive’ successfully unpacked and MD5 sums checked
+
+The downloaded binary packages are in
+	C:\Users\KEERTHIVASAN S\AppData\Local\Temp\RtmpCG872j\downloaded_packages
+EXPERIMENT 11 - Reading Data into R and S3 Class
+ [1] "challenge.csv"               "chickens.csv"                "epa78.txt"                  
+ [4] "example.log"                 "fwf-sample.txt"              "massey-rating.txt"          
+ [7] "mini-gapminder-africa.csv"   "mini-gapminder-americas.csv" "mini-gapminder-asia.csv"    
+[10] "mini-gapminder-europe.csv"   "mini-gapminder-oceania.csv"  "mtcars.csv"                 
+[13] "mtcars.csv.bz2"              "mtcars.csv.zip"              "whitespace-sample.txt"      
+           name state         code
+1    John Smith    WA 418-Y11-4111
+2 Mary Hartford    CA 319-Z19-4341
+3    Evan Nolan    IL 219-532-c301
+[1] 108
+ALFA ROMEO                                                                     ALFA ROMEO           78010003
+ALFETTA                              03  81  8    74  7   89  9                ALFETTA              78010053
+           model class pass1 lugg1 pass2 lugg2 pass3 lugg3 pass4 lugg4   model_again record_id
+2        ALFETTA     3    81     8    74     7    89     9    NA    NA       ALFETTA  78010053
+3    SPIDER 2000     1    NA    NA    NA    NA    NA    NA    NA    NA   SPIDER 2000  78010103
+5        GREMLIN     3    79     9    NA    NA    NA    NA    79     9       GREMLIN  78020053
+6          PACER     4    89    11    NA    NA    NA    NA    89    11         PACER  78020103
+7    PACER WAGON     7    90    26    91    26    NA    NA    NA    NA   PACER WAGON  78020153
+8        CONCORD     4    88    12    90    11    90    11    83    16       CONCORD  78020203
+9  CONCORD WAGON     7    91    30    NA    NA    91    30    NA    NA CONCORD WAGON  78020253
+10 MATADOR COUPE     5    97    14    97    14    NA    NA    NA    NA MATADOR COUPE  78020303
+11 MATADOR SEDAN     6   110    20    NA    NA   110    20    NA    NA MATADOR SEDAN  78020353
+12 MATADOR WAGON     9   112    50    NA    NA   112    50    NA    NA MATADOR WAGON  78020403
+16           FOX     3    84    11    84    11    84    11    NA    NA           FOX  78050053
+17     FOX WAGON     7    83    40    NA    NA    83    40    NA    NA     FOX WAGON  78050103
+18          5000     4    90    15    NA    NA    90    15    NA    NA          5000  78050153
+20     AVANTI II     2    75     8    75     8    NA    NA    NA    NA     AVANTI II  78065053
+   maker_code      maker max_volume
+2         010 ALFA ROMEO         98
+3         010 ALFA ROMEO         NA
+5         020        AMC         88
+6         020        AMC        100
+7         020        AMC        117
+8         020        AMC        101
+9         020        AMC        121
+10        020        AMC        111
+11        020        AMC        130
+12        020        AMC        162
+16        050       AUDI         95
+17        050       AUDI        123
+18        050       AUDI        105
+20        065     AVANTI         83
+  class  size_class models min_volume max_volume
+1     2 minicompact      1         83         83
+2     3  subcompact      3         88         98
+3     4     compact      3        100        105
+4     5    mid-size      1        111        111
+5     6       large      1        130        130
+6     7 small wagon      3        117        123
+7     9 large wagon      1        162        162
+        x         y 
+ "double" "logical" 
+indexing challenge.csv [=================================================] 294.93MB/s, eta:  0s                                                                                               # A tibble: 1,000 × 5
+     row   col expected           actual     file                                              
+   <int> <int> <chr>              <chr>      <chr>                                             
+ 1  1002     2 1/0/T/F/TRUE/FALSE 2015-01-16 D:/Tools/R-4.6.2/library/readr/extdata/challenge.…
+ 2  1003     2 1/0/T/F/TRUE/FALSE 2018-05-18 D:/Tools/R-4.6.2/library/readr/extdata/challenge.…
+ 3  1004     2 1/0/T/F/TRUE/FALSE 2015-09-05 D:/Tools/R-4.6.2/library/readr/extdata/challenge.…
+ 4  1005     2 1/0/T/F/TRUE/FALSE 2012-11-28 D:/Tools/R-4.6.2/library/readr/extdata/challenge.…
+ 5  1006     2 1/0/T/F/TRUE/FALSE 2020-01-13 D:/Tools/R-4.6.2/library/readr/extdata/challenge.…
+ 6  1007     2 1/0/T/F/TRUE/FALSE 2016-04-17 D:/Tools/R-4.6.2/library/readr/extdata/challenge.…
+ 7  1008     2 1/0/T/F/TRUE/FALSE 2011-05-14 D:/Tools/R-4.6.2/library/readr/extdata/challenge.…
+ 8  1009     2 1/0/T/F/TRUE/FALSE 2020-07-18 D:/Tools/R-4.6.2/library/readr/extdata/challenge.…
+ 9  1010     2 1/0/T/F/TRUE/FALSE 2011-04-30 D:/Tools/R-4.6.2/library/readr/extdata/challenge.…
+10  1011     2 1/0/T/F/TRUE/FALSE 2010-05-11 D:/Tools/R-4.6.2/library/readr/extdata/challenge.…
+# ℹ 990 more rows
+# ℹ Use `print(n = ...)` to see more rows
+[1] 0
+indexing challenge.csv [===================================================] 2.15GB/s, eta:  0s                                                                                               # A tibble: 0 × 5
+# ℹ 5 variables: row <int>, col <int>, expected <chr>, actual <chr>, file <chr>
+'data.frame':	2000 obs. of  2 variables:
+ $ x: num  404 4172 3004 787 37 ...
+ $ y: Date, format: NA NA NA ...
+            ip               user                time method
+1 172.21.13.45 Microsoft\\JohnDoe 2001-04-09 01:39:04    GET
+2    127.0.0.1              frank 2000-10-10 20:55:36    GET
+                                 path status bytes
+1 /scripts/iisadmin/ism.dll?http/serv    200  3401
+2                      /apache_pb.gif    200  2326
+[1] 87
+[1] 61
+      name     height       mass hair_color skin_color  eye_color birth_year     gender 
+         1          1          1          1          1          1          1          1 
+ homeworld      films    species   vehicles  starships    created     edited        url 
+         1          5          1          2          2          1          1          1 
+                    name height   mass        gender                       homeworld n_films
+1         Luke Skywalker    172   77.0          male  http://swapi.co/api/planets/1/       5
+2                  C-3PO    167   75.0           n/a  http://swapi.co/api/planets/1/       6
+3                  R2-D2     96   32.0           n/a  http://swapi.co/api/planets/8/       7
+4            Darth Vader    202  136.0          male  http://swapi.co/api/planets/1/       4
+5            Leia Organa    150   49.0        female  http://swapi.co/api/planets/2/       5
+6              Owen Lars    178  120.0          male  http://swapi.co/api/planets/1/       3
+7     Beru Whitesun lars    165   75.0        female  http://swapi.co/api/planets/1/       3
+8                  R5-D4     97   32.0           n/a  http://swapi.co/api/planets/1/       1
+9      Biggs Darklighter    183   84.0          male  http://swapi.co/api/planets/1/       1
+10        Obi-Wan Kenobi    182   77.0          male http://swapi.co/api/planets/20/       6
+11      Anakin Skywalker    188   84.0          male  http://swapi.co/api/planets/1/       3
+12        Wilhuff Tarkin    180     NA          male http://swapi.co/api/planets/21/       2
+13             Chewbacca    228  112.0          male http://swapi.co/api/planets/14/       5
+14              Han Solo    180   80.0          male http://swapi.co/api/planets/22/       4
+15                Greedo    173   74.0          male http://swapi.co/api/planets/23/       1
+16 Jabba Desilijic Tiure    175 1358.0 hermaphrodite http://swapi.co/api/planets/24/       3
+17        Wedge Antilles    170   77.0          male http://swapi.co/api/planets/22/       3
+18      Jek Tono Porkins    180  110.0          male http://swapi.co/api/planets/26/       1
+19                  Yoda     66   17.0          male http://swapi.co/api/planets/28/       5
+20             Palpatine    170   75.0          male  http://swapi.co/api/planets/8/       5
+21             Boba Fett    183   78.2          male http://swapi.co/api/planets/10/       3
+22                 IG-88    200  140.0          none http://swapi.co/api/planets/28/       1
+23                 Bossk    190  113.0          male http://swapi.co/api/planets/29/       1
+24      Lando Calrissian    177   79.0          male http://swapi.co/api/planets/30/       2
+25                 Lobot    175   79.0          male  http://swapi.co/api/planets/6/       1
+26                Ackbar    180   83.0          male http://swapi.co/api/planets/31/       2
+27            Mon Mothma    150     NA        female http://swapi.co/api/planets/32/       1
+28          Arvel Crynyd     NA     NA          male http://swapi.co/api/planets/28/       1
+29 Wicket Systri Warrick     88   20.0          male  http://swapi.co/api/planets/7/       1
+30             Nien Nunb    160   68.0          male http://swapi.co/api/planets/33/       1
+31          Qui-Gon Jinn    193   89.0          male http://swapi.co/api/planets/28/       1
+32           Nute Gunray    191   90.0          male http://swapi.co/api/planets/18/       3
+33         Finis Valorum    170     NA          male  http://swapi.co/api/planets/9/       1
+34         Jar Jar Binks    196   66.0          male  http://swapi.co/api/planets/8/       2
+35          Roos Tarpals    224   82.0          male  http://swapi.co/api/planets/8/       1
+36            Rugor Nass    206     NA          male  http://swapi.co/api/planets/8/       1
+37              Ric Olié    183     NA          male  http://swapi.co/api/planets/8/       1
+38                 Watto    137     NA          male http://swapi.co/api/planets/34/       2
+39               Sebulba    112   40.0          male http://swapi.co/api/planets/35/       1
+40         Quarsh Panaka    183     NA          male  http://swapi.co/api/planets/8/       1
+41        Shmi Skywalker    163     NA        female  http://swapi.co/api/planets/1/       2
+42            Darth Maul    175   80.0          male http://swapi.co/api/planets/36/       1
+43           Bib Fortuna    180     NA          male http://swapi.co/api/planets/37/       1
+44           Ayla Secura    178   55.0        female http://swapi.co/api/planets/37/       3
+45              Dud Bolt     94   45.0          male http://swapi.co/api/planets/39/       1
+46               Gasgano    122     NA          male http://swapi.co/api/planets/40/       1
+47        Ben Quadinaros    163   65.0          male http://swapi.co/api/planets/41/       1
+48            Mace Windu    188   84.0          male http://swapi.co/api/planets/42/       3
+49          Ki-Adi-Mundi    198   82.0          male http://swapi.co/api/planets/43/       3
+50             Kit Fisto    196   87.0          male http://swapi.co/api/planets/44/       3
+51             Eeth Koth    171     NA          male http://swapi.co/api/planets/45/       2
+52            Adi Gallia    184   50.0        female  http://swapi.co/api/planets/9/       2
+53           Saesee Tiin    188     NA          male http://swapi.co/api/planets/47/       2
+54           Yarael Poof    264     NA          male http://swapi.co/api/planets/48/       1
+55              Plo Koon    188   80.0          male http://swapi.co/api/planets/49/       3
+56            Mas Amedda    196     NA          male http://swapi.co/api/planets/50/       2
+57          Gregar Typho    185   85.0          male  http://swapi.co/api/planets/8/       1
+58                 Cordé    157     NA        female  http://swapi.co/api/planets/8/       1
+59           Cliegg Lars    183     NA          male  http://swapi.co/api/planets/1/       1
+60     Poggle the Lesser    183   80.0          male http://swapi.co/api/planets/11/       2
+61       Luminara Unduli    170   56.2        female http://swapi.co/api/planets/51/       2
+62         Barriss Offee    166   50.0        female http://swapi.co/api/planets/51/       1
+63                 Dormé    165     NA        female  http://swapi.co/api/planets/8/       1
+64                 Dooku    193   80.0          male http://swapi.co/api/planets/52/       2
+65   Bail Prestor Organa    191     NA          male  http://swapi.co/api/planets/2/       2
+66            Jango Fett    183   79.0          male http://swapi.co/api/planets/53/       1
+67            Zam Wesell    168   55.0        female http://swapi.co/api/planets/54/       1
+68       Dexter Jettster    198  102.0          male http://swapi.co/api/planets/55/       1
+69               Lama Su    229   88.0          male http://swapi.co/api/planets/10/       1
+70               Taun We    213     NA        female http://swapi.co/api/planets/10/       1
+71            Jocasta Nu    167     NA        female  http://swapi.co/api/planets/9/       1
+72         Ratts Tyerell     79   15.0          male http://swapi.co/api/planets/38/       1
+73                R4-P17     96     NA        female http://swapi.co/api/planets/28/       2
+74            Wat Tambor    193   48.0          male http://swapi.co/api/planets/56/       1
+75              San Hill    191     NA          male http://swapi.co/api/planets/57/       1
+76              Shaak Ti    178   57.0        female http://swapi.co/api/planets/58/       2
+77              Grievous    216  159.0          male http://swapi.co/api/planets/59/       1
+78               Tarfful    234  136.0          male http://swapi.co/api/planets/14/       1
+79       Raymus Antilles    188   79.0          male  http://swapi.co/api/planets/2/       2
+80             Sly Moore    178   48.0        female http://swapi.co/api/planets/60/       2
+81            Tion Medon    206   80.0          male http://swapi.co/api/planets/12/       1
+82                  Finn     NA     NA          male http://swapi.co/api/planets/28/       1
+83                   Rey     NA     NA        female http://swapi.co/api/planets/28/       1
+84           Poe Dameron     NA     NA          male http://swapi.co/api/planets/28/       1
+85                   BB8     NA     NA          none http://swapi.co/api/planets/28/       1
+86        Captain Phasma     NA     NA        female http://swapi.co/api/planets/28/       1
+87         Padmé Amidala    165   45.0        female  http://swapi.co/api/planets/8/       3
+   n_vehicles
+1           2
+2           0
+3           0
+4           0
+5           1
+6           0
+7           0
+8           0
+9           0
+10          1
+11          2
+12          0
+13          1
+14          0
+15          0
+16          0
+17          1
+18          0
+19          0
+20          0
+21          0
+22          0
+23          0
+24          0
+25          0
+26          0
+27          0
+28          0
+29          0
+30          0
+31          1
+32          0
+33          0
+34          0
+35          0
+36          0
+37          0
+38          0
+39          0
+40          0
+41          0
+42          1
+43          0
+44          0
+45          0
+46          0
+47          0
+48          0
+49          0
+50          0
+51          0
+52          0
+53          0
+54          0
+55          0
+56          0
+57          0
+58          0
+59          0
+60          0
+61          0
+62          0
+63          0
+64          1
+65          0
+66          0
+67          1
+68          0
+69          0
+70          0
+71          0
+72          0
+73          0
+74          0
+75          0
+76          0
+77          1
+78          0
+79          0
+80          0
+81          0
+82          0
+83          0
+84          0
+85          0
+86          0
+87          0
+           planet                      planet_url                   climate population
+1        Alderaan  http://swapi.co/api/planets/2/                 temperate  2.000e+09
+2        Yavin IV  http://swapi.co/api/planets/3/       temperate, tropical  1.000e+03
+3            Hoth  http://swapi.co/api/planets/4/                    frozen         NA
+4         Dagobah  http://swapi.co/api/planets/5/                     murky         NA
+5          Bespin  http://swapi.co/api/planets/6/                 temperate  6.000e+06
+6           Endor  http://swapi.co/api/planets/7/                 temperate  3.000e+07
+7           Naboo  http://swapi.co/api/planets/8/                 temperate  4.500e+09
+8       Coruscant  http://swapi.co/api/planets/9/                 temperate  1.000e+12
+9          Kamino http://swapi.co/api/planets/10/                 temperate  1.000e+09
+10       Geonosis http://swapi.co/api/planets/11/           temperate, arid  1.000e+11
+11         Utapau http://swapi.co/api/planets/12/    temperate, arid, windy  9.500e+07
+12       Mustafar http://swapi.co/api/planets/13/                       hot  2.000e+04
+13       Kashyyyk http://swapi.co/api/planets/14/                  tropical  4.500e+07
+14    Polis Massa http://swapi.co/api/planets/15/     artificial temperate   1.000e+06
+15        Mygeeto http://swapi.co/api/planets/16/                    frigid  1.900e+07
+16        Felucia http://swapi.co/api/planets/17/                hot, humid  8.500e+06
+17 Cato Neimoidia http://swapi.co/api/planets/18/          temperate, moist  1.000e+07
+18      Saleucami http://swapi.co/api/planets/19/                       hot  1.400e+09
+19        Stewjon http://swapi.co/api/planets/20/                 temperate         NA
+20         Eriadu http://swapi.co/api/planets/21/                  polluted  2.200e+10
+21       Corellia http://swapi.co/api/planets/22/                 temperate  3.000e+09
+22          Rodia http://swapi.co/api/planets/23/                       hot  1.300e+09
+23      Nal Hutta http://swapi.co/api/planets/24/                 temperate  7.000e+09
+24      Dantooine http://swapi.co/api/planets/25/                 temperate  1.000e+03
+25     Bestine IV http://swapi.co/api/planets/26/                 temperate  6.200e+07
+26    Ord Mantell http://swapi.co/api/planets/27/                 temperate  4.000e+09
+27        unknown http://swapi.co/api/planets/28/                   unknown         NA
+28      Trandosha http://swapi.co/api/planets/29/                      arid  4.200e+07
+29        Socorro http://swapi.co/api/planets/30/                      arid  3.000e+08
+30       Mon Cala http://swapi.co/api/planets/31/                 temperate  2.700e+10
+31      Chandrila http://swapi.co/api/planets/32/                 temperate  1.200e+09
+32        Sullust http://swapi.co/api/planets/33/               superheated  1.850e+10
+33       Toydaria http://swapi.co/api/planets/34/                 temperate  1.100e+07
+34      Malastare http://swapi.co/api/planets/35/ arid, temperate, tropical  2.000e+09
+35       Dathomir http://swapi.co/api/planets/36/                 temperate  5.200e+03
+36         Ryloth http://swapi.co/api/planets/37/ temperate, arid, subartic  1.500e+09
+37    Aleen Minor http://swapi.co/api/planets/38/                   unknown         NA
+38        Vulpter http://swapi.co/api/planets/39/          temperate, artic  4.210e+08
+39        Troiken http://swapi.co/api/planets/40/                   unknown         NA
+40           Tund http://swapi.co/api/planets/41/                   unknown  0.000e+00
+41     Haruun Kal http://swapi.co/api/planets/42/                 temperate  7.053e+05
+42          Cerea http://swapi.co/api/planets/43/                 temperate  4.500e+08
+43    Glee Anselm http://swapi.co/api/planets/44/       tropical, temperate  5.000e+08
+44       Iridonia http://swapi.co/api/planets/45/                   unknown         NA
+45        Tholoth http://swapi.co/api/planets/46/                   unknown         NA
+46        Iktotch http://swapi.co/api/planets/47/        arid, rocky, windy         NA
+47        Quermia http://swapi.co/api/planets/48/                   unknown         NA
+48          Dorin http://swapi.co/api/planets/49/                 temperate         NA
+49       Champala http://swapi.co/api/planets/50/                 temperate  3.500e+09
+50         Mirial http://swapi.co/api/planets/51/                   unknown         NA
+51        Serenno http://swapi.co/api/planets/52/                   unknown         NA
+52   Concord Dawn http://swapi.co/api/planets/53/                   unknown         NA
+53          Zolan http://swapi.co/api/planets/54/                   unknown         NA
+54           Ojom http://swapi.co/api/planets/55/                    frigid  5.000e+08
+55          Skako http://swapi.co/api/planets/56/                 temperate  5.000e+11
+56     Muunilinst http://swapi.co/api/planets/57/                 temperate  5.000e+09
+57          Shili http://swapi.co/api/planets/58/                 temperate         NA
+58          Kalee http://swapi.co/api/planets/59/ arid, temperate, tropical  4.000e+09
+59         Umbara http://swapi.co/api/planets/60/                   unknown         NA
+60       Tatooine  http://swapi.co/api/planets/1/                      arid  2.000e+05
+61          Jakku http://swapi.co/api/planets/61/                   unknown         NA
+   diameter n_residents
+1     12500           3
+2     10200           0
+3      7200           0
+4      8900           0
+5    118000           1
+6      4900           1
+7     12120          11
+8     12240           3
+9     19720           3
+10    11370           1
+11    12900           1
+12     4200           0
+13    12765           2
+14        0           0
+15    10088           0
+16     9100           0
+17        0           1
+18    14920           0
+19        0           1
+20    13490           1
+21    11000           2
+22     7549           1
+23    12150           1
+24     9830           0
+25     6400           1
+26    14050           0
+27        0          10
+28        0           1
+29        0           1
+30    11030           1
+31    13500           1
+32    12780           1
+33     7900           1
+34    18880           1
+35    10480           1
+36    10600           2
+37       NA           1
+38    14900           1
+39       NA           1
+40    12190           1
+41    10120           1
+42       NA           1
+43    15600           1
+44       NA           1
+45       NA           0
+46       NA           1
+47       NA           1
+48    13400           1
+49       NA           1
+50       NA           2
+51       NA           1
+52       NA           1
+53       NA           1
+54       NA           1
+55       NA           1
+56    13800           1
+57       NA           1
+58    13850           1
+59       NA           1
+60    10465          10
+61       NA           0
+                    name height mass        gender                       homeworld n_films
+16 Jabba Desilijic Tiure    175 1358 hermaphrodite http://swapi.co/api/planets/24/       3
+45              Dud Bolt     94   45          male http://swapi.co/api/planets/39/       1
+19                  Yoda     66   17          male http://swapi.co/api/planets/28/       5
+   n_vehicles   bmi
+16          0 443.4
+45          0  50.9
+19          0  39.0
+                name height mass gender n_films n_vehicles  bmi   planet climate population
+1     Luke Skywalker    172   77   male       5          2 26.0 Tatooine    arid      2e+05
+2              C-3PO    167   75    n/a       6          0 26.9 Tatooine    arid      2e+05
+3 Beru Whitesun lars    165   75 female       3          0 27.5 Tatooine    arid      2e+05
+4        Darth Vader    202  136   male       4          0 33.3 Tatooine    arid      2e+05
+5  Biggs Darklighter    183   84   male       1          0 25.1 Tatooine    arid      2e+05
+6          Owen Lars    178  120   male       3          0 37.9 Tatooine    arid      2e+05
+  diameter n_residents
+1    10465          10
+2    10465          10
+3    10465          10
+4    10465          10
+5    10465          10
+6    10465          10
+
+    Naboo  Tatooine   unknown  Alderaan Coruscant 
+       11        10        10         3         3 
+         gender height   mass
+1        female  170.2   54.0
+2 hermaphrodite  175.0 1358.0
+3          male  178.0   81.0
+4           n/a  120.0   46.3
+5          none  200.0  140.0
+             planet                name height
+Alderaan   Alderaan Bail Prestor Organa    191
+Coruscant Coruscant          Adi Gallia    184
+Kamino       Kamino             Lama Su    229
+Naboo         Naboo        Roos Tarpals    224
+Tatooine   Tatooine         Darth Vader    202
+unknown     unknown               IG-88    200
+                                name measure value
+Luke Skywalker.height Luke Skywalker  height 172.0
+C-3PO.height                   C-3PO  height 167.0
+R2-D2.height                   R2-D2  height  96.0
+Luke Skywalker.mass   Luke Skywalker    mass  77.0
+C-3PO.mass                     C-3PO    mass  75.0
+R2-D2.mass                     R2-D2    mass  32.0
+Luke Skywalker.bmi    Luke Skywalker     bmi  26.0
+C-3PO.bmi                      C-3PO     bmi  26.9
+R2-D2.bmi                      R2-D2     bmi  34.7
+                                name value.height value.mass value.bmi
+Luke Skywalker.height Luke Skywalker          172         77      26.0
+C-3PO.height                   C-3PO          167         75      26.9
+R2-D2.height                   R2-D2           96         32      34.7
+<dqreport> fwf_sample: 3 rows x 3 columns, 0 duplicate rows, 0.0% cells missing
+<dqreport> epa78: 14 rows x 15 columns, 0 duplicate rows, 25.2% cells missing
+<dqreport> challenge: 2000 rows x 2 columns, 79 duplicate rows, 25.0% cells missing
+<dqreport> web_log: 2 rows x 7 columns, 0 duplicate rows, 0.0% cells missing
+<dqreport> sw_people: 87 rows x 8 columns, 0 duplicate rows, 8.9% cells missing
+<dqreport> sw_planets: 61 rows x 6 columns, 0 duplicate rows, 9.6% cells missing
+<dqreport> sw_merged: 87 rows x 12 columns, 0 duplicate rows, 9.8% cells missing
+Data quality summary for sw_merged 
+      column      type n_missing n_unique pct_missing
+        name character         0       87         0.0
+      height   numeric         6       46         6.9
+        mass   numeric        28       39        32.2
+      gender character         0        5         0.0
+     n_films   integer         0        7         0.0
+  n_vehicles   integer         0        3         0.0
+         bmi   numeric        28       48        32.2
+      planet character         0       49         0.0
+     climate character         0       16         0.0
+  population   numeric        24       34        27.6
+    diameter   numeric        16       31        18.4
+ n_residents   integer         0        5         0.0
+Column with most missing values: mass 32.2 %
+[1] "dqreport"
+[1] "dq() needs a data frame, not a integer"
+[1] "dqreport needs: dataset, n_rows, columns"
+  format size_KB load_ms types_kept
+1    CSV  1225.3      62      FALSE
+2    RDS    54.0      21       TRUE
+[1] "dqreport"
+<dqreport> epa78: 14 rows x 15 columns, 0 duplicate rows, 25.2% cells missing
+EXPERIMENT 12 - Maximum Likelihood and Statistical Tests
+[1] 100
+[1] 3.1
+[1] 5.080808
+         [,1] [,2] [,3] [,4] [,5] [,6] [,7] [,8] [,9] [,10] [,11] [,12] [,13]
+observed  9.0   12 26.0 20.0 12.0  7.0  6.0  4.0    1   1.0   1.0     0     1
+expected  4.5   14 21.6 22.4 17.3 10.7  5.6  2.5    1   0.3   0.1     0     0
+P(more than 6 discoveries): 0.03880421 
+P(no discovery): 0.0450492 
+90% years have at most: 5 discoveries
+[1] 3.064
+[1] 2.900805
+[1] 0.1089514
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  10.00   50.00   79.00   73.65  100.00  200.00 
+        estimate   std_error
+shape 4.21183339 0.359345474
+rate  0.05719657 0.005181243
+[1] -1253.796
+[1] TRUE
+      shape         rate    
+  4.211833392   0.057196572 
+ (0.359345474) (0.005181243)
+                    gamma      Weibull  log-normal
+AIC          2511.2502482 2514.4494467 2526.638597
+BIC          2518.3249167 2521.5241153 2533.713266
+KS_statistic    0.1281486    0.1396646    0.149309
+     gamma    Weibull log-normal 
+"rejected" "rejected" "rejected" 
+[1] "gamma"
+[1] 79
+[1] 6.614057
+BOOTSTRAP CONFIDENCE INTERVAL CALCULATIONS
+Based on 2000 bootstrap replicates
+
+CALL : 
+
+Intervals : 
+Level     Percentile            BCa          
+95%   (60, 80 )   (60, 80 )  
+Calculations and Intervals on Original Scale
+       feed weight.n weight.mean weight.sd
+1    casein     12.0       323.6      64.4
+2 horsebean     10.0       160.2      38.6
+3   linseed     12.0       218.8      52.2
+4  meatmeal     11.0       276.9      64.9
+5   soybean     14.0       246.4      54.1
+6 sunflower     12.0       328.9      48.8
+            Df Sum Sq Mean Sq F value   Pr(>F)    
+feed         5 231129   46226   15.37 5.94e-10 ***
+Residuals   65 195556    3009                     
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+	Shapiro-Wilk normality test
+
+data:  residuals(fit)
+W = 0.98616, p-value = 0.6272
+
+
+	Bartlett test of homogeneity of variances
+
+data:  weight by feed
+Bartlett's K-squared = 3.2597, df = 5, p-value = 0.66
+
+                         diff       lwr      upr  p adj
+horsebean-casein    -163.3833 -232.3469 -94.4198 0.0000
+linseed-casein      -104.8333 -170.5875 -39.0792 0.0002
+soybean-casein       -77.1548 -140.5171 -13.7925 0.0084
+meatmeal-horsebean   116.7091   46.3351 187.0831 0.0001
+soybean-horsebean     86.2286   19.5417 152.9155 0.0042
+sunflower-horsebean  168.7167   99.7531 237.6802 0.0000
+sunflower-linseed    110.1667   44.4125 175.9208 0.0001
+sunflower-soybean     82.4881   19.1258 145.8504 0.0039
+
+	Kruskal-Wallis rank sum test
+
+data:  weight by feed
+Kruskal-Wallis chi-squared = 37.343, df = 5, p-value = 5.113e-07
+
+EXPERIMENT 9 - Ordered and Unordered Factors
+cut ordered = TRUE 
+[1] "Fair"      "Good"      "Very Good" "Premium"   "Ideal"    
+color ordered = TRUE 
+[1] "D" "E" "F" "G" "H" "I" "J"
+clarity ordered = TRUE 
+[1] "I1"   "SI2"  "SI1"  "VS2"  "VS1"  "VVS2" "VVS1" "IF"  
+clarity3
+  Low   Mid  High 
+23000 20429 10511 
+carat_band
+ <0.5 0.5-1 1-1.5 1.5-2    2+ 
+17674 17206 12825  4081  2154 
+          <0.5  0.5-1 1-1.5   1.5-2      2+
+Fair       830 2221.0  4209  7521.5 12454.0
+Good       645 2362.0  4899  9086.0 14998.0
+Very Good  661 2422.0  5600 10522.0 15642.0
+Premium    802 2340.5  5445 10743.0 15184.5
+Ideal      808 2241.0  6323 11379.0 15908.0
+  (Intercept)         cut.L      cut.Q         cut.C      cut^4
+1           1 -6.324555e-01  0.5345225 -3.162278e-01  0.1195229
+2           1 -3.162278e-01 -0.2672612  6.324555e-01 -0.4780914
+3           1 -3.510833e-17 -0.5345225  1.755417e-16  0.7171372
+4           1  3.162278e-01 -0.2672612 -6.324555e-01 -0.4780914
+5           1  6.324555e-01  0.5345225  3.162278e-01  0.1195229
+attr(,"assign")
+[1] 0 1 1 1 1
+attr(,"contrasts")
+attr(,"contrasts")$cut
+[1] "contr.poly"
+
+  (Intercept) cutGood cutVery Good cutPremium cutIdeal
+1           1       0            0          0        0
+2           1       1            0          0        0
+3           1       0            1          0        0
+4           1       0            0          1        0
+5           1       0            0          0        1
+attr(,"assign")
+[1] 0 1 1 1 1
+attr(,"contrasts")
+attr(,"contrasts")$cut
+[1] "contr.treatment"
+
+  (Intercept) cut1 cut2 cut3 cut4
+1           1    1    0    0    0
+2           1    0    1    0    0
+3           1    0    0    1    0
+4           1    0    0    0    1
+5           1   -1   -1   -1   -1
+attr(,"assign")
+[1] 0 1 1 1 1
+attr(,"contrasts")
+attr(,"contrasts")$cut
+[1] "contr.sum"
+
+       cut.L        cut.Q        cut.C        cut^4 
+ 0.120714107 -0.035114713  0.013479121 -0.001561564 
+     cutGood cutVery Good   cutPremium     cutIdeal 
+  0.08004819   0.11721477   0.13934460   0.16121755 
+       cut1        cut2        cut3        cut4 
+-0.09956502 -0.01951684  0.01764975  0.03977958 
+polynomial  treatment        sum 
+ 0.9826161  0.9826161  0.9826161 
+[1] TRUE
+[1] TRUE
+[1] 1681
+Call:
+
+Coefficients:
+                Value Std. Error t value
+InflMedium     0.5664    0.10465   5.412
+InflHigh       1.2888    0.12716  10.136
+TypeApartment -0.5724    0.11924  -4.800
+TypeAtrium    -0.3662    0.15517  -2.360
+TypeTerrace   -1.0910    0.15149  -7.202
+ContHigh       0.3603    0.09554   3.771
+
+Intercepts:
+            Value   Std. Error t value
+Low|Medium  -0.4961  0.1248    -3.9739
+Medium|High  0.6907  0.1255     5.5049
+
+Residual Deviance: 3479.149 
+AIC: 3495.149 
+                 OR 2.5 % 97.5 %
+InflMedium    1.762 1.436  2.164
+InflHigh      3.628 2.832  4.663
+TypeApartment 0.564 0.446  0.712
+TypeAtrium    0.693 0.511  0.940
+TypeTerrace   0.336 0.249  0.451
+ContHigh      1.434 1.189  1.730
+    Infl  Type Cont   Low Medium  High
+1    Low Tower High 0.298  0.284 0.418
+2 Medium Tower High 0.194  0.247 0.559
+3   High Tower High 0.105  0.172 0.723
+[1] 3495.149
+[1] 3498.084
+[1] 0.1699315
+[1] "4" "6" "8"
+[1] 2 2 1 2 3 2
+[1] 6 6 4 6 8 6
+[1] 2.09375
+[1] 6.1875
+
+     Fair      Good Very Good   Premium     Ideal 
+        0         0         0     13791     21551 
+
+Premium   Ideal 
+  13791   21551 

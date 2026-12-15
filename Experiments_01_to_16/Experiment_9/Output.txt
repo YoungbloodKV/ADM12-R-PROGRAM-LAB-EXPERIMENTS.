@@ -1,0 +1,114 @@
+EXPERIMENT 9 - Ordered and Unordered Factors
+cut ordered = TRUE 
+[1] "Fair"      "Good"      "Very Good" "Premium"   "Ideal"    
+color ordered = TRUE 
+[1] "D" "E" "F" "G" "H" "I" "J"
+clarity ordered = TRUE 
+[1] "I1"   "SI2"  "SI1"  "VS2"  "VS1"  "VVS2" "VVS1" "IF"  
+clarity3
+  Low   Mid  High 
+23000 20429 10511 
+carat_band
+ <0.5 0.5-1 1-1.5 1.5-2    2+ 
+17674 17206 12825  4081  2154 
+          <0.5  0.5-1 1-1.5   1.5-2      2+
+Fair       830 2221.0  4209  7521.5 12454.0
+Good       645 2362.0  4899  9086.0 14998.0
+Very Good  661 2422.0  5600 10522.0 15642.0
+Premium    802 2340.5  5445 10743.0 15184.5
+Ideal      808 2241.0  6323 11379.0 15908.0
+  (Intercept)         cut.L      cut.Q         cut.C      cut^4
+1           1 -6.324555e-01  0.5345225 -3.162278e-01  0.1195229
+2           1 -3.162278e-01 -0.2672612  6.324555e-01 -0.4780914
+3           1 -3.510833e-17 -0.5345225  1.755417e-16  0.7171372
+4           1  3.162278e-01 -0.2672612 -6.324555e-01 -0.4780914
+5           1  6.324555e-01  0.5345225  3.162278e-01  0.1195229
+attr(,"assign")
+[1] 0 1 1 1 1
+attr(,"contrasts")
+attr(,"contrasts")$cut
+[1] "contr.poly"
+
+  (Intercept) cutGood cutVery Good cutPremium cutIdeal
+1           1       0            0          0        0
+2           1       1            0          0        0
+3           1       0            1          0        0
+4           1       0            0          1        0
+5           1       0            0          0        1
+attr(,"assign")
+[1] 0 1 1 1 1
+attr(,"contrasts")
+attr(,"contrasts")$cut
+[1] "contr.treatment"
+
+  (Intercept) cut1 cut2 cut3 cut4
+1           1    1    0    0    0
+2           1    0    1    0    0
+3           1    0    0    1    0
+4           1    0    0    0    1
+5           1   -1   -1   -1   -1
+attr(,"assign")
+[1] 0 1 1 1 1
+attr(,"contrasts")
+attr(,"contrasts")$cut
+[1] "contr.sum"
+
+       cut.L        cut.Q        cut.C        cut^4 
+ 0.120714107 -0.035114713  0.013479121 -0.001561564 
+     cutGood cutVery Good   cutPremium     cutIdeal 
+  0.08004819   0.11721477   0.13934460   0.16121755 
+       cut1        cut2        cut3        cut4 
+-0.09956502 -0.01951684  0.01764975  0.03977958 
+polynomial  treatment        sum 
+ 0.9826161  0.9826161  0.9826161 
+[1] TRUE
+[1] TRUE
+[1] 1681
+Call:
+
+Coefficients:
+                Value Std. Error t value
+InflMedium     0.5664    0.10465   5.412
+InflHigh       1.2888    0.12716  10.136
+TypeApartment -0.5724    0.11924  -4.800
+TypeAtrium    -0.3662    0.15517  -2.360
+TypeTerrace   -1.0910    0.15149  -7.202
+ContHigh       0.3603    0.09554   3.771
+
+Intercepts:
+            Value   Std. Error t value
+Low|Medium  -0.4961  0.1248    -3.9739
+Medium|High  0.6907  0.1255     5.5049
+
+Residual Deviance: 3479.149 
+AIC: 3495.149 
+                 OR 2.5 % 97.5 %
+InflMedium    1.762 1.436  2.164
+InflHigh      3.628 2.832  4.663
+TypeApartment 0.564 0.446  0.712
+TypeAtrium    0.693 0.511  0.940
+TypeTerrace   0.336 0.249  0.451
+ContHigh      1.434 1.189  1.730
+    Infl  Type Cont   Low Medium  High
+1    Low Tower High 0.298  0.284 0.418
+2 Medium Tower High 0.194  0.247 0.559
+3   High Tower High 0.105  0.172 0.723
+[1] 3495.149
+[1] 3498.084
+[1] 0.1699315
+[1] "4" "6" "8"
+[1] 2 2 1 2 3 2
+[1] 6 6 4 6 8 6
+[1] 2.09375
+[1] 6.1875
+
+     Fair      Good Very Good   Premium     Ideal 
+        0         0         0     13791     21551 
+
+Premium   Ideal 
+  13791   21551 
+ 
+        0         0         0     13791     21551 
+
+Premium   Ideal 
+  13791   21551 
