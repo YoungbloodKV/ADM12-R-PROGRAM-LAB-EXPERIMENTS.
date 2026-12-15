@@ -1,0 +1,7 @@
+Pearson correlations (all 150 flowers)
+             Sepal length Sepal width Petal length Petal width
+Sepal length        1.000      -0.118        0.872       0.818
+Sepal width        -0.118       1.000       -0.428      -0.366
+Petal length        0.872      -0.428        1.000       0.963
+Petal width         0.818      -0.366        0.963       1.000
+PNG saved: TRUE 
