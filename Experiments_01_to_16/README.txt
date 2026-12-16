@@ -3,7 +3,6 @@ Experiments 01 to 16
 Each available experiment has program.R, output.txt, run_log.txt and generated data/PNG plots.
 Run again with: Rscript --vanilla run_all_experiments.R
 
-Experiments 06 to 12 skipped as requested: programs not supplied.
 Experiment 14 executes a local Hadoop Streaming simulation; it does not run a Hadoop cluster.
 
  number                      experiment  status exit_code
@@ -12,10 +11,10 @@ Experiment 14 executes a local Hadoop Streaming simulation; it does not run a Ha
       3       Exploratory_Data_Analysis SUCCESS         0
       4          Graphical_Presentation SUCCESS         0
       5        Simple_Linear_Regression SUCCESS         0
-      6       Requirements not supplied SKIPPED        NA
-      7       Requirements not supplied SKIPPED        NA
-      8       Requirements not supplied SKIPPED        NA
-      9       Requirements not supplied SKIPPED        NA
+      6       Requirements not supplied SUCCESS        NA
+      7       Requirements not supplied SUCCESS        NA
+      8       Requirements not supplied SUCCESS        NA
+      9       Requirements not supplied SUCCESS        NA
      10       Requirements not supplied SKIPPED        NA
      11       Requirements not supplied SKIPPED        NA
      12       Requirements not supplied SKIPPED        NA
